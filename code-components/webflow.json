@@ -1,0 +1,23 @@
+{
+  "library": {
+    "name": "WF SE Demo Components",
+    "components": [
+      "./src/**/*.webflow.@(js|jsx|mjs|ts|tsx)"
+    ],
+    "description": "Example of Code Components inside Webflow",
+    "id": "wf-se-demo-components",
+    "sharedDependencies": {
+      "@webflow/react": "^1.0.2",
+      "@webflow/data-types": "^1.0.2",
+      "react": "^19.2.0",
+      "react-dom": "^19.2.0"
+    }
+  },
+  "telemetry": {
+    "global": {
+      "allowTelemetry": true,
+      "lastPrompted": 1761435833572,
+      "version": "1.8.46"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "telemetry": {
+    "global": {
+      "allowTelemetry": true,
+      "lastPrompted": 1761528708587,
+      "version": "1.8.46"
+    }
+  },
+  "library": {
+    "components": [
+      "**/*.webflow.@(js|jsx|mjs|ts|tsx)"
+    ],
+    "id": "wf-se-demo-components",
+    "name": "WF SE Demo Components",
+    "description": "Example of Code Components inside Webflow",
+    "sharedDependencies": {
+      "@webflow/react": "^1.0.2",
+      "@webflow/data-types": "^1.0.2",
+      "react": "^19.2.0",
+      "react-dom": "^19.2.0"
+    }
+  }
+}
