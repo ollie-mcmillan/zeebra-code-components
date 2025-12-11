@@ -1,11 +1,11 @@
 {
   "library": {
-    "name": "WF SE Demo Components",
+    "name": "Zeebra Code Components",
     "components": [
       "./src/**/*.webflow.@(js|jsx|mjs|ts|tsx)"
     ],
-    "description": "Example of Code Components inside Webflow",
-    "id": "wf-se-demo-components",
+    "description": "Code components for Zeebra payments platform",
+    "id": "zeebra-code-components",
     "sharedDependencies": {
       "@webflow/react": "^1.0.2",
       "@webflow/data-types": "^1.0.2",
